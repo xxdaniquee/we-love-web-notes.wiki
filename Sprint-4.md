@@ -37,7 +37,7 @@ ik wel comments voorbij komen, maar staan alle regels best dicht bij elkaar en <
 lijkt het op een hele grote lap tekst. Ik denk dat dit vooral te maken heeft <br>
 met bepaalde voorkeuren, maar het is iets dat mij wel opviel.
 
-> Voorbeeld: https://github.com/xxdaniquee/look-and-feel-corporate-identity/blob/447b9acf45bc3af3874de2897043111884bfce02/index.html#L33C1-L45C31
+> Voorbeeld: https://github.com/xxdaniquee/look-and-feel-corporate-identity/blob/447b9acf45bc3af3874de2897043111884bfce02/index.html#L33C1-L45C31 <br>
 > Voorbeeld: https://github.com/xxdaniquee/look-and-feel-corporate-identity/blob/447b9acf45bc3af3874de2897043111884bfce02/styles/main.css#L112C1-L121C4
 
 ## Conclusie
