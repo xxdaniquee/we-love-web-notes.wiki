@@ -16,7 +16,7 @@ alleen, maar met dezelfde kleuren en heb dit nooit ingesteld. Aangezien dit voor
 toegankelijk best wel belangrijk is, zou ik dit dus ook moeten toevoegen aan mijn <br>
 eigen code. 
 
-> Gebruikte code: https://github.com/Hadil24A/the-client-website/blob/8c10cd19cef5b6e3e94cbfd8d7916d22e7c8f030/styles/stylesv2l.css#L138C1-L172C2
+> Gebruikte code: https://github.com/Hadil24A/the-client-website/blob/8c10cd19cef5b6e3e94cbfd8d7916d22e7c8f030/styles/stylesv2l.css#L138C1-L172C2 <br>
 > Gebruikte bron: https://css-tricks.com/a-complete-guide-to-dark-mode-on-the-web/
 
 
